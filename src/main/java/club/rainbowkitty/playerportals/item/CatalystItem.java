@@ -203,6 +203,9 @@ public abstract class CatalystItem extends PolymerModelItem {
     private static List<Component> lines(Component component) {
         List<Component> lines = new ArrayList<>();
         List<Component> line = new ArrayList<>();
+        //? if >=26.4
+        //component.visitWithoutResult((style, text) -> {
+        //? if <26.4
         component.visit((style, text) -> {
             String[] parts = text.split("\n", -1);
             for (int i = 0; i < parts.length; i++) {

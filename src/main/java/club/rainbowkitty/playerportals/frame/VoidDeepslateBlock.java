@@ -42,7 +42,7 @@ import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.material.MapColor;
@@ -194,7 +194,7 @@ public final class VoidDeepslateBlock extends Block implements PolymerTexturedBl
     // Deepslate's properties under key, glowing a little dimmer than crying obsidian.
     private static Properties properties(ResourceKey<Block> key) {
         return BlockBehaviour.Properties.of().mapColor(MapColor.DEEPSLATE)
-                .requiresCorrectToolForDrops().strength(3.0F, 6.0F).sound(SoundType.DEEPSLATE)
+                .requiresCorrectToolForDrops().strength(3.0F, 6.0F).sound(BlockSoundSets.DEEPSLATE)
                 .lightLevel(state -> LIGHT).randomTicks().setId(key);
     }
 
